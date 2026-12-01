@@ -1,43 +1,43 @@
 {
-  "version": "6.82.1",
+  "version": "6.83.0",
   "notes": "See the [release notes](https://github.com/scainet-enterprise/forge-releases/blob/main/RELEASE_NOTES.md) for details.\n\n## Downloads\n| Platform | File |\n|----------|------|\n| Windows (x64) | `.msi` or `.exe` (NSIS installer) |\n| macOS (Apple Silicon) | `.dmg` (M1/M2/M3/M4) |\n| macOS (Intel) | `.dmg` (x86_64) |\n| Linux (x64) | `.deb` or `.AppImage` |",
-  "pub_date": "2026-11-25T01:32:14.114Z",
+  "pub_date": "2026-12-01T04:57:11.761Z",
   "platforms": {
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTRiSS9hTGlEZ1ZRdTcva2dRY2ViOFlXeHdaNXhKTXpGTFE2QU5yOGgwQ0Q1UVdaMDdNVGt1OU5tOVZkanZzMHc1SksrZ0xza1VqOEMvTkFsV3gxb3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTY2NzY5CWZpbGU6U0NBSU5FVC1Gb3JnZS5hcHAudGFyLmd6ClhoNnNFZGg3cDRZOFloeWs5YkhuQklVNzNEckZPMFJMNzdJTm9ZVWdiZEhIQ3R0dStFVHpFMTdXb1BLYm9tNG5zUXcwc0tOK0Q4Vk96MHNJd1VDZ0NnPT0K",
-      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.82.1/SCAINET-Forge_aarch64.app.tar.gz"
-    },
-    "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTRiSS9hTGlEZ1ZRdTcva2dRY2ViOFlXeHdaNXhKTXpGTFE2QU5yOGgwQ0Q1UVdaMDdNVGt1OU5tOVZkanZzMHc1SksrZ0xza1VqOEMvTkFsV3gxb3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTY2NzY5CWZpbGU6U0NBSU5FVC1Gb3JnZS5hcHAudGFyLmd6ClhoNnNFZGg3cDRZOFloeWs5YkhuQklVNzNEckZPMFJMNzdJTm9ZVWdiZEhIQ3R0dStFVHpFMTdXb1BLYm9tNG5zUXcwc0tOK0Q4Vk96MHNJd1VDZ0NnPT0K",
-      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.82.1/SCAINET-Forge_aarch64.app.tar.gz"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTJZeEhYN1JXZGMwNzZ3aUNiREoxSjYzb01jaTRqV3VMeDEvRDRnZUM2OU84YWxYalBOQ1FIR1JaYUxsYTUrY1pUVDEwVDdMS2lEcFFNckZ5dEQrL2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTY2ODY4CWZpbGU6U0NBSU5FVC1Gb3JnZS5hcHAudGFyLmd6CnF6YVFvVWhJT0pwRTRPS0xxaVVwKzZNRWR3QzhFdHlaRExCNk4wS1ZHUzdxY0VnZWsxSC9wZVhZTkdMYlEwL0NUeFNEK1UyWnd2UHhzNUlPU005ekNRPT0K",
-      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.82.1/SCAINET-Forge_x64.app.tar.gz"
-    },
-    "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTJZeEhYN1JXZGMwNzZ3aUNiREoxSjYzb01jaTRqV3VMeDEvRDRnZUM2OU84YWxYalBOQ1FIR1JaYUxsYTUrY1pUVDEwVDdMS2lEcFFNckZ5dEQrL2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTY2ODY4CWZpbGU6U0NBSU5FVC1Gb3JnZS5hcHAudGFyLmd6CnF6YVFvVWhJT0pwRTRPS0xxaVVwKzZNRWR3QzhFdHlaRExCNk4wS1ZHUzdxY0VnZWsxSC9wZVhZTkdMYlEwL0NUeFNEK1UyWnd2UHhzNUlPU005ekNRPT0K",
-      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.82.1/SCAINET-Forge_x64.app.tar.gz"
-    },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTc3ZGkrWnRKamNBd002RllQbEYxVm53Mkl6T0xha1pOZkN0dzNwY3JrMmlPNms3aG5Cazg2alhtNURVSWpiMXE0bnN1WkNXV2tQZVVpSWw4QktxM2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTY4NjY5CWZpbGU6U0NBSU5FVC1Gb3JnZV82LjgyLjFfYW1kNjQuQXBwSW1hZ2UKVWJnbG9PemFtRU9BNDBaODNLQXVMTTl1TUF1WkNrZ0dSOU9RVXpQUkZYY3dxS2dKY3RFVWUvSTUwVmhBRmhzOVhqa3hWS1NYZ0YwWEhCNXg1VGhTQmc9PQo=",
-      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.82.1/SCAINET-Forge_6.82.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTlrTThxVks0TG0xYTRyeFdSNjJBdDc2ZmlOWFNsc2ZsK21VQWJMK3VqUzJiODE5aCtEd1Uwb0JKektwdzY2VlJmU1IyMWZlZ2ZxS0FFUkl1TktKeXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQwOTc4CWZpbGU6U0NBSU5FVC1Gb3JnZV82LjgzLjBfYW1kNjQuQXBwSW1hZ2UKY0d6NWRMT2NVbDhxcFJINXo4Y2V2QWlXVzVwVkx4R1NYRVNTbXBNOEM1NzBXRVVFV2g0Rk81WHd3SmdiOFc1a3ZmZUNzdWpnS054WjFaUVU3UXhLRGc9PQo=",
+      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.83.0/SCAINET-Forge_6.83.0_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTc3ZGkrWnRKamNBd002RllQbEYxVm53Mkl6T0xha1pOZkN0dzNwY3JrMmlPNms3aG5Cazg2alhtNURVSWpiMXE0bnN1WkNXV2tQZVVpSWw4QktxM2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTY4NjY5CWZpbGU6U0NBSU5FVC1Gb3JnZV82LjgyLjFfYW1kNjQuQXBwSW1hZ2UKVWJnbG9PemFtRU9BNDBaODNLQXVMTTl1TUF1WkNrZ0dSOU9RVXpQUkZYY3dxS2dKY3RFVWUvSTUwVmhBRmhzOVhqa3hWS1NYZ0YwWEhCNXg1VGhTQmc9PQo=",
-      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.82.1/SCAINET-Forge_6.82.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTlrTThxVks0TG0xYTRyeFdSNjJBdDc2ZmlOWFNsc2ZsK21VQWJMK3VqUzJiODE5aCtEd1Uwb0JKektwdzY2VlJmU1IyMWZlZ2ZxS0FFUkl1TktKeXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQwOTc4CWZpbGU6U0NBSU5FVC1Gb3JnZV82LjgzLjBfYW1kNjQuQXBwSW1hZ2UKY0d6NWRMT2NVbDhxcFJINXo4Y2V2QWlXVzVwVkx4R1NYRVNTbXBNOEM1NzBXRVVFV2g0Rk81WHd3SmdiOFc1a3ZmZUNzdWpnS054WjFaUVU3UXhLRGc9PQo=",
+      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.83.0/SCAINET-Forge_6.83.0_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTMrR29ZMWZHbW5zaTNCSVlPSDVVZi93MnFxdzlYNkVzZERBdS9JWnpqQ1FabSs2ZjBKLzFTZldqRlJZalRQaVFzMEc3b1ZERkdMZ0lnRjZUWDUwU3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTY4NjY5CWZpbGU6U0NBSU5FVC1Gb3JnZV82LjgyLjFfYW1kNjQuZGViCmYyVDBTU0RqTHJYT0w5S0Y5ckxjRHpiZzBWTExRNzVIVzZMTWwwY3hacFcrd3hVM0p1M1BqanRoOUhxRUxyMmdJVzZmS1Z2SFF3S3ZGYlBwZXlMOENnPT0K",
-      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.82.1/SCAINET-Forge_6.82.1_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTZ6dHpjTWtjMVI3VzVTSWlOMS95N1Q5UmFHQ3Q4NGZFMnNVM052YTM3YXBkYlJVTFdlblhXU1hkNnpzaVFnU1JaNElpNlY3cXdmT3RuRFY3U21LL0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQwOTc4CWZpbGU6U0NBSU5FVC1Gb3JnZV82LjgzLjBfYW1kNjQuZGViCkRwditWWnpicXljNldvcC9nd2FlMlJXMmNRV2kzcnlpR1I0SkJLS2dENHFLVTJyVlFVSzl1Y1dqOXJCZjEybDB6aGtEblZZV0RJVFhVTElQOWhWZ0RRPT0K",
+      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.83.0/SCAINET-Forge_6.83.0_amd64.deb"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aXllc0s5Mm81SnlxRXVVd0ZyM3dDdHFZZERXV0FPa21RYjlwMERRT3RRL2tsRUtRZnA3NUh6Wk4yNUxYVjBMQk42ZDBVNDVyUThzSm1SSkZXcS9laXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTcwMzI4CWZpbGU6U0NBSU5FVC1Gb3JnZV82LjgyLjFfeDY0LXNldHVwLmV4ZQpNdGN4MTBmOFY0aXA5Z2FvZ1ZDVi83TnI4U1p2MzdaNkR3YTY4aDFpZWRwaDQwRTJBR2FUTENmRFlCZHI2WWc2cHJ4NFNxMDUwL1NEaTZoZ1RKa1NBQT09Cg==",
-      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.82.1/SCAINET-Forge_6.82.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTBwazBZcGNieThQWnkycGJrUldDdFBVa2tFSUdyRS8vYk93U3NIai9STjhPZHc5VHMwYzI5LzVLOEtkMkVYbklEc1JLS0dSWnpoU1hLNVJnUUZOSEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQyNDYyCWZpbGU6U0NBSU5FVC1Gb3JnZV82LjgzLjBfeDY0LXNldHVwLmV4ZQpBRWZxTTd6Sld6SDY5S2E2aUxKeWltam5hcnoyWXhPZkQvZXJYa0t6M3k3OFlUVWF0c2QzVGRienJxWEhFWmsrL2RLMXdhMjJlODNhMDY1UnI2SlhCdz09Cg==",
+      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.83.0/SCAINET-Forge_6.83.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aXllc0s5Mm81SnlxRXVVd0ZyM3dDdHFZZERXV0FPa21RYjlwMERRT3RRL2tsRUtRZnA3NUh6Wk4yNUxYVjBMQk42ZDBVNDVyUThzSm1SSkZXcS9laXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTcwMzI4CWZpbGU6U0NBSU5FVC1Gb3JnZV82LjgyLjFfeDY0LXNldHVwLmV4ZQpNdGN4MTBmOFY0aXA5Z2FvZ1ZDVi83TnI4U1p2MzdaNkR3YTY4aDFpZWRwaDQwRTJBR2FUTENmRFlCZHI2WWc2cHJ4NFNxMDUwL1NEaTZoZ1RKa1NBQT09Cg==",
-      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.82.1/SCAINET-Forge_6.82.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTBwazBZcGNieThQWnkycGJrUldDdFBVa2tFSUdyRS8vYk93U3NIai9STjhPZHc5VHMwYzI5LzVLOEtkMkVYbklEc1JLS0dSWnpoU1hLNVJnUUZOSEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQyNDYyCWZpbGU6U0NBSU5FVC1Gb3JnZV82LjgzLjBfeDY0LXNldHVwLmV4ZQpBRWZxTTd6Sld6SDY5S2E2aUxKeWltam5hcnoyWXhPZkQvZXJYa0t6M3k3OFlUVWF0c2QzVGRienJxWEhFWmsrL2RLMXdhMjJlODNhMDY1UnI2SlhCdz09Cg==",
+      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.83.0/SCAINET-Forge_6.83.0_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTlSei9zNjhIdS85N1A4OXNmc3k4VVcvaFRoZHhiU2xCbmswMTRkN3dQVWkrTUx4VUNtQ2dNNkhURHlsQ2VxZTAzK0VHN1AwMUFGRzh6bGdnMHRoL1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTAwOTYxCWZpbGU6U0NBSU5FVC1Gb3JnZS5hcHAudGFyLmd6CnplcGw1RHFTYTZOc2FNY2djdVY5T2UxblZ1dkZYczFEeS9RYklaQWFYdUFudTlLNFBPdkdFbGFXN29OWEJScWJyMzB2d2FmYjBvOFdud0FFQW92MkFRPT0K",
+      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.83.0/SCAINET-Forge_aarch64.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aTlSei9zNjhIdS85N1A4OXNmc3k4VVcvaFRoZHhiU2xCbmswMTRkN3dQVWkrTUx4VUNtQ2dNNkhURHlsQ2VxZTAzK0VHN1AwMUFGRzh6bGdnMHRoL1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTAwOTYxCWZpbGU6U0NBSU5FVC1Gb3JnZS5hcHAudGFyLmd6CnplcGw1RHFTYTZOc2FNY2djdVY5T2UxblZ1dkZYczFEeS9RYklaQWFYdUFudTlLNFBPdkdFbGFXN29OWEJScWJyMzB2d2FmYjBvOFdud0FFQW92MkFRPT0K",
+      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.83.0/SCAINET-Forge_aarch64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aXphN1NVZmdVNWVVMTVvVmk0NlJPYzdWamVvY1pmckdRTzk3Z2h3YmNlT1hqTks2ZThDekZCUDdBZmo5M1RLSHM2Z25TZ1NlL3g4YU9DNTBSVTRHV0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTAxMDIyCWZpbGU6U0NBSU5FVC1Gb3JnZS5hcHAudGFyLmd6CjZ3ejVPbWN0T1loRndhRGtjeHkzeTBnRHBWOUtjNHdiNTN5a0RlOWtQVTUxK1RlR2w4eXlLTitlNjUxb3ZqRXQvaHRKSHZ5TEZVUEVqWDFPU0RBa0JRPT0K",
+      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.83.0/SCAINET-Forge_x64.app.tar.gz"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM1cyc1VyZTU2aXphN1NVZmdVNWVVMTVvVmk0NlJPYzdWamVvY1pmckdRTzk3Z2h3YmNlT1hqTks2ZThDekZCUDdBZmo5M1RLSHM2Z25TZ1NlL3g4YU9DNTBSVTRHV0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTAxMDIyCWZpbGU6U0NBSU5FVC1Gb3JnZS5hcHAudGFyLmd6CjZ3ejVPbWN0T1loRndhRGtjeHkzeTBnRHBWOUtjNHdiNTN5a0RlOWtQVTUxK1RlR2w4eXlLTitlNjUxb3ZqRXQvaHRKSHZ5TEZVUEVqWDFPU0RBa0JRPT0K",
+      "url": "https://github.com/scainet-enterprise/forge-releases/releases/download/v6.83.0/SCAINET-Forge_x64.app.tar.gz"
     }
   }
 }

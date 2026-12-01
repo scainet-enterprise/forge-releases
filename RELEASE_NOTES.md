@@ -5,6 +5,24 @@
 
 ## Unreleased
 
+## 6.83.0 (2026-11-30)
+
+Projects, the staged project lifecycle, are now part of the Enterprise plan. On Free, Pro and Business you can no longer create a Project or change one, and the Work Hub shows New Project as an Enterprise feature. Projects you already have are kept: you can still open and read them, and their documents stay in your project folder. They are read-only until your account is on Enterprise, and you can still archive or delete them. Jobs, Daily Flow, Threads and Meetings are not affected. The old limit of one project on Free is gone, because Free now has none.
+
+Forge is ready for work reports from outside agents. Once your SCAINET account starts sending them, an agent that works on one of your tasks can leave a short report: open the task to read the latest report in full, with earlier ones tucked below. The task card shows who did the work, what they reported (done, partly done, blocked or handed back) and a one-line summary. Reports are read only, and they don't change the task's status. Until then nothing changes on screen. Jobs and job tasks now show the same tag as Daily Flow tasks for work done by an outside agent.
+
+Daily Flow now keeps in step with SCAINET Connector agents more reliably. You can see which agent changed a task and when. Blocked or failed updates are no longer lost, a task you re-open stays re-opened on all your devices, and a new Cancelled status covers work an agent takes back. Re-opening a job task now also clears its finished time everywhere.
+
+Daily Flow days are listed in calendar order, and future days no longer appear early. Open days, jobs and the file Explorer refresh by themselves after a sync, and one damaged task no longer stops the rest of a day from syncing.
+
+Formatted text from agents and documents is now cleaned before it is shown, so a document can't run hidden code or sneak in unsafe links. Tables, code, images and ordinary links still display as before. The update banner also shows release notes as plain text.
+
+Some plan-based settings and limits now update as soon as your plan changes, instead of keeping the old value until you reopen the screen. Meetings reload their consent and transcript when you switch to another meeting. A guided tour with a missing chapter no longer breaks the tour menu.
+
+Forge's check on where it may save files now handles folders reached through a shortcut, such as a linked home or project folder, or the way a Mac names its temporary folders. Saving a persona, a programme document or a charter in such a folder is no longer wrongly refused, and a path that only looks like it is inside an allowed folder is no longer let through. A project's folder name also no longer changes spelling when Forge retries setting up a workspace.
+
+Cloud jobs are now more secure. The checks and tools a cloud job runs can no longer see the job's private keys.
+
 ## 6.82.1 (2026-11-25)
 
 This release delivers the changes listed under 6.82.0, which was not published. There are no other changes.
