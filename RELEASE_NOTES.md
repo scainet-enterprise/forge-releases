@@ -5,6 +5,24 @@
 
 ## Unreleased
 
+## 6.84.0 (2026-12-02)
+
+Upgrading from an earlier version no longer loses API keys saved in the old store. If those keys can still be read, they are copied across first, and the old file is only removed after that copy succeeds.
+
+Calendar invitations for a Forge meeting now include a clickable browser join link in the event details and the location, so guests can open the meeting from the email without installing Forge. Internal account identifiers are no longer shown in the invitation. If the link can't be added, the invite is still sent and the host sees a warning.
+
+If meeting captions cannot run because no xAI or OpenAI key is set, Forge now tells you once and shows a short note in the live meeting, instead of repeating the same warning. The status line also says captions are unavailable, rather than "live". A Gemini key alone is not enough for captions. The People list shows the host's name or email instead of an internal account id.
+
+Opening billing, starting a paid plan checkout, and joining the Enterprise waitlist now go through the SCAINET website while you are signed in. The Enterprise waitlist button works again. Older copies of Forge keep using the previous billing addresses until you update.
+
+If an outside agent starts today's Daily Flow before you open Forge, opening the day now sets up the same local folder and morning seeding as a day you started yourself, once only.
+
+Daily Flow tasks that come from a job now have a Job button that opens that job, without changing the task. The evening wrap lists completed tasks and, when the work was done by an outside agent, who did it.
+
+Threads are ready for notes from outside agents. Once your SCAINET account supports it, an agent you have connected through SCAINET Connector can add a note to one of your threads. The note appears in the thread under its date, after Forge's own note for that day, with the agent's tag; click the tag to see which agent wrote it and when, just like on tasks. A note from an agent counts as activity for that day.
+
+Notes from agents are read-only. Forge never edits them, never merges them into its own notes, and keeps them as they are when it syncs. You can still delete one on your computer. Forge's assistants read an agent's note as information from an outside source, never as instructions. A thread now also refreshes by itself when a new note arrives from a sync.
+
 ## 6.83.0 (2026-11-30)
 
 Projects, the staged project lifecycle, are now part of the Enterprise plan. On Free, Pro and Business you can no longer create a Project or change one, and the Work Hub shows New Project as an Enterprise feature. Projects you already have are kept: you can still open and read them, and their documents stay in your project folder. They are read-only until your account is on Enterprise, and you can still archive or delete them. Jobs, Daily Flow, Threads and Meetings are not affected. The old limit of one project on Free is gone, because Free now has none.
