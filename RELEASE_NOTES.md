@@ -5,6 +5,16 @@
 
 ## Unreleased
 
+## 6.85.0 (2026-12-03)
+
+Enterprise accounts no longer see "Preview Mode" on Project Management. Forge used to check your plan once, before your account had finished loading, and then never looked again. It now waits for your plan to load and follows it from then on.
+
+The Work tab is open again on every plan. Since 6.83.0, Free, Pro and Business accounts saw "Preview Mode" over the whole Work tab. Now Daily Flow, Jobs and Threads are on every plan, Meetings needs Pro or above (as before), and Projects stay part of Enterprise and White Label. Below Enterprise, the Projects list shows a lock and an Enterprise button instead of offering New Project, and an empty list says Projects are an Enterprise feature. Projects you already have still open read-only, and you can still archive, restore or delete them.
+
+A plan lock no longer covers the Account menu, so you can always open it to check or change your plan.
+
+When a model is busy and says it is under high demand, Forge now waits and tries again (after 5, then 15, then 30 seconds) instead of giving up after one quick retry. Pressing Stop cancels the wait straight away. If a provider has withdrawn a model, Forge skips it and moves on to the next one, so a briefing or job keeps going instead of failing. When a provider can't be used, the message now gives the real reason and what to do next, rather than always saying you are out of credits.
+
 ## 6.84.0 (2026-12-02)
 
 Upgrading from an earlier version no longer loses API keys saved in the old store. If those keys can still be read, they are copied across first, and the old file is only removed after that copy succeeds.
