@@ -5,6 +5,12 @@
 
 ## Unreleased
 
+## 6.86.0 (2026-12-04)
+
+This is a security and maintenance update. Forge now uses newer, patched versions of several of the building blocks it is made from, including fixes for two critical security alerts and a number of smaller ones. Nothing changes in how Forge looks or works.
+
+SCAINET's cloud connection to GitHub keeps working with the updated security library, and a new automatic test now checks that connection before every release.
+
 ## 6.85.0 (2026-12-03)
 
 Enterprise accounts no longer see "Preview Mode" on Project Management. Forge used to check your plan once, before your account had finished loading, and then never looked again. It now waits for your plan to load and follows it from then on.
