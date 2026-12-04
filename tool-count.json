@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "count": 278,
+  "count": 285,
   "display": "250+",
-  "updated": "2026-11-17",
+  "updated": "2026-11-19",
   "source": "scainet-forge ACTUAL_TOOL_BASELINE (CI-asserted against docs/TOOLS.md)"
 }
