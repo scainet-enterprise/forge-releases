@@ -5,6 +5,14 @@
 
 ## Unreleased
 
+## 6.87.0 (2026-12-04)
+
+Organisation reports are now read in full. Before, an advisor seat only saw the first 8,000 characters of a long report, the Board only saw part of the company's signed Vision and Strategy, and long reports in the board pack could be cut short. Now every one of them reads the whole thing. A report that is final when it is written is also attached to the board pack, just as it already appears on the shelf.
+
+The new spreadsheet editor is included but switched off for now. It lets you edit cells and formulas, format, fill, paste from Excel or Google Sheets, undo, and save safely, with your agent able to make changes you can review and undo. It stays off while we finish the last checks, and we will let you know when it is ready to try.
+
+Forge is now built on a newer version of the toolkit its screens are made from. This closes the last open security alerts on Forge's building blocks. Nothing changes in how Forge looks or works.
+
 ## 6.86.0 (2026-12-04)
 
 This is a security and maintenance update. Forge now uses newer, patched versions of several of the building blocks it is made from, including fixes for two critical security alerts and a number of smaller ones. Nothing changes in how Forge looks or works.
